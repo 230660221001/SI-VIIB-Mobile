@@ -1,0 +1,5 @@
+# Refleksi Tugas 15 — RuangAdu
+
+Hasil pengujian paling penting pada aplikasi **RuangAdu** adalah verifikasi validasi form dan otorisasi sesi pelapor (`TC-03` hingga `TC-06`), karena keduanya memastikan hanya pengguna dengan sesi aktif dan data lengkap yang dapat mengirimkan tiket pengaduan. Batasan utama yang masih perlu diperbaiki adalah sifat penyimpanan data pada `PengaduanRepository` yang masih berjalan di memori sementara serta belum dijalankannya pengujian langsung pada perangkat fisik Android (`TC-08`). Tindakan utama yang akan dilakukan sebelum UAS adalah menambahkan persistensi data agar tiket pengaduan tidak hilang saat aplikasi ditutup dan menguji aplikasi secara langsung pada perangkat Android.
+
+Deklarasi penggunaan AI: Gemini — membantu menyusun kerangka dokumentasi penggunaan, pemetaan kebutuhan, dan skenario pengujian berdasarkan kode project RuangAdu; seluruh skenario dijalankan dan hasil aktual dicatat oleh penulis.
